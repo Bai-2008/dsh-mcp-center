@@ -1,0 +1,31 @@
+$schema: ../../schema/registry.schema.json
+name: io.github.akii-technologies/revenue-scout
+display_name: Revenue Scout
+description: Revenue Scout 帮助销售团队在公开的社交媒体讨论中发现和审阅潜在客户需求。通过限定权限的 API 密钥，Claude 或 Codex 可查看授权品牌、活动、已保存的线索和来源，并准备回复草稿，由用户自行审核和发布。
+description_en: Find and review social media leads with original posts and prepared replies.
+version: 1.1.0
+homepage: https://revenuescout.ai/product/agents
+vendor: Akii Technologies, Ltd
+transport:
+  type: streamable_http
+  url: https://revenuescout.ai/api/mcp
+  headers:
+    - name: Authorization
+      description: Scoped Revenue Scout API key using bearer authentication
+      obtain_at: https://revenuescout.ai/product/agents
+      required: true
+      secret: true
+tools: []
+categories:
+  - 办公
+  - 搜索
+tags:
+  - 销售线索
+  - 社交媒体
+  - prospecting
+official: true
+verified: false
+clients:
+  - claude-desktop
+license: Proprietary
+last_checked: 2026-12-15
