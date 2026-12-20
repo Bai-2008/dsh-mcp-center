@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "以 Git 仓库为数据库、GitHub Actions 为校验器、GitHub Pages 为前端的 MCP Server 市场。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.12.0"
   },

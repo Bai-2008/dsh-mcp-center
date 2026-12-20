@@ -4,7 +4,7 @@
   "private": true,
   "description": "原生 MCP 市场与连接管理器：安装、检查、管理、更新、编辑和卸载 MCP 连接。",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "icon": "icon.svg",
   "exports": {
     ".": "./index.js",
@@ -21,6 +21,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
+    "LICENSE",
     "README.md"
   ],
   "dsh": {

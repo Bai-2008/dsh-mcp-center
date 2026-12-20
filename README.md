@@ -648,4 +648,6 @@ dist/registry.json     verified: true    # 构建产物
 
 ## License
 
-MIT
+本项目采用 **[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)**，全文见 [LICENSE](LICENSE)。
+
+目录条目中的 `license` 字段描述各 MCP Server 自身的许可，不随本项目的许可变更。

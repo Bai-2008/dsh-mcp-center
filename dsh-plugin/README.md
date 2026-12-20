@@ -76,3 +76,7 @@ npm run build:plugin
 - 安装表单会把凭据写入本机连接，并在插件自己的本机副本中保存一份；不会上传到市场网站。
 - 副本文件是本地明文，安全边界等同于当前 Windows 用户；不需要时可在卸载连接或删除该文件。
 - 图标在构建时转成内联 data URI，不依赖外站热链。
+
+## License
+
+本项目采用 **[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)**，全文见 [LICENSE](LICENSE)。
